@@ -1,0 +1,1 @@
+# Hugo - Azure Static Web App - Template
